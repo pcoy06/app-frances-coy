@@ -1,0 +1,29 @@
+{
+  "name": "Lector de francés",
+  "short_name": "Francés",
+  "description": "Aprende francés leyendo libros por niveles, con voz, pronunciación y traducción de cada palabra, misiones de trabajo y diccionario.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#161f42",
+  "theme_color": "#161f42",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
